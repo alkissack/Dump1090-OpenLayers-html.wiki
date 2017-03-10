@@ -17,7 +17,7 @@ I have update the above data and also included some bespoke data. such that:
  -Interesting? : 1 (yes)
  -Owner : unknown (null)
  -Short name : King Air
- -Trail code : 4 (see trail codes below)
+ -Trail code : 5 (see trail codes below)
  -Type: Beech C-12U-3 Huron
  -reg:  84-00156
  -type: BE20
