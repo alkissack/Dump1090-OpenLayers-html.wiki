@@ -1,3 +1,4 @@
+= The '\db' directory
 The files in the \db directory, a series of json files, are provided and used to perform a look up on aircraft types.
 
 As supplied with dump1090-fa they contain 3 bits of information, icao (utilising the json filename as the prefix to this), 'r' registration and 't' type.  So given {"A0001":{"r":"FAV0001","t":"A319"}} in file E.json we have:
@@ -5,6 +6,7 @@ As supplied with dump1090-fa they contain 3 bits of information, icao (utilising
  -type: A319 
  -Registration/call: FAV0001.
 
+= My changes
 This is referenced in planeObject.js (function PlaneObject(icao)).
 
 I have update the above data and also included some bespoke data. such that:
@@ -20,3 +22,13 @@ I have update the above data and also included some bespoke data. such that:
  -reg:  84-00156
  -type: BE20
 
+= Trail codes
+Certain aircraft are displayed with their trails already on (regardless of whether they have been individually selected, or select all has been used)
+
+The codes I use are:
+ - 1 = Mil/noTrail
+ - 2 = Civ/noTrail 
+ - 5 = Mil/Trail 
+ - 6 = Civ/Trail 
+ - 0 = ?/noTrail 
+ - 3,4,7 = ERR
