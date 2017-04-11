@@ -1,7 +1,3 @@
-This modification provides alternative aircraft icons.
-1. index.html - load my js file: myMarkers.js  (ref: AK10A)
-2. plaenObject.js (ref: AK10B)
-
 This modification provides bespoke aircraft icons.
 
  - index.html - load my js file: myMarkers.js  (ref: AK10A)
