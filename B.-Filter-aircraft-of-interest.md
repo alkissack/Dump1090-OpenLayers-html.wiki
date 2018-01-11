@@ -3,6 +3,6 @@ This modification provides an extension to the altitude filter that allows you t
  - index.html -   Alter the 'form' (ref: AK11A)
  - planeObject.js - isFiltered function changes -  (ref: AK11B)
  - script.js - onResetAltitudeFilters  -  (ref: AK11C)
- - script.js - updatePlaneFilter  -  (ref: AK11d)
+ - script.js - updatePlaneFilter  -  (ref: AK11D)
 
 ![permanent labels](http://www.kissack.co.uk/public/adsb/filter.png)
