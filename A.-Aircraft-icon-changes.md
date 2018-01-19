@@ -6,3 +6,8 @@ This modification provides bespoke aircraft icons.
  - myMarkers.js - new file with my icon preferences  -  (ref: AK10C)
 
 ![permanent labels](http://www.kissack.co.uk/public/adsb/f3.png)
+
+You can view all the icons at:
+http://<your ip/dump1090/test/extended_markers_test.html
+
+![all labels](http://www.kissack.co.uk/public/adsb/extimg.png)
