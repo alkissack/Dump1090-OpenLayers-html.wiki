@@ -10,4 +10,4 @@ This modification provides bespoke aircraft icons.
 You can view all the icons at:
 http://<your ip/dump1090/test/extended_markers_test.html
 
-![all labels](http://www.kissack.co.uk/public/adsb/extimg.png)
+![all labels](http://www.kissack.co.uk/images/adsb/extimg.png)
