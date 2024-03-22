@@ -5,4 +5,4 @@ This modification provides an extension to the altitude filter that allows you t
  - script.js - onResetAltitudeFilters  -  (ref: AK11C)
  - script.js - updatePlaneFilter  -  (ref: AK11D)
 
-![permanent labels](http://www.kissack.co.uk/public/adsb/specfilter.png)
+![permanent labels](http://www.kissack.co.uk/images/adsb/specfilter.png)
